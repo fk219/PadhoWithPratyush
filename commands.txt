@@ -1,0 +1,17 @@
+uv init day1                    //Will create day1 folder
+cd day1 
+uv venv --pythin 3.11           //It will create virtual environemnt
+
+.\.venv\Scripts\activate.ps1      // It will start the virtual environemnt named day1. But this command will only work in powershell.
+deactivate                        // To exit virtual environemnt
+
+
+source .venv/bin/activate     //To activate virtual environemnt in BASH
+
+
+code hello_llm.py                 // To create a file named in hello_llm.py and start coding
+
+
+python ./hello_llm.py               // TO execute the code
+
+uv add groq python-dotenv             // To install 
